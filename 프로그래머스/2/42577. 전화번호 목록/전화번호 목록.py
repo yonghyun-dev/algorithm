@@ -16,6 +16,5 @@ def solution(phone_book):
             if a in se:
                 return False
 
-        if phone not in se:
-            se.add(phone)
+        se.add(phone)
     return True
